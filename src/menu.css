@@ -679,7 +679,11 @@
 .home-map-img.is-ready {
   opacity: 1;
 }
+/* Full width, so the height cap letterboxes the SVG's content centred like the image's `object-fit: contain` instead
+   of narrowing the SVG to the left edge, where it would peek out beside the picture. */
 .home-map-view .map-preview {
+  display: block;
+  width: 100%;
   border: 0;
   border-radius: 0;
   max-height: 52vh;
