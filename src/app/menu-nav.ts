@@ -420,6 +420,9 @@ export function createMenuNav({ game, ui, coop, coach, execute, fitBattlefield }
       case "menu-codex":
         screens.show(page("codex"));
         break;
+      case "menu-editor":
+        screens.show(page("editor"));
+        break;
       case "menu-play":
         screens.show(page("play"));
         break;
